@@ -1,4 +1,4 @@
-# Automated GTA 6 News Website
+# Automated GTA 6 News Website [ENDED ITS SERVICE @ 28th DEC, 2026]
 
 A fully automated news aggregator for Grand Theft Auto VI. Fetches news from RSS feeds, summarizes them using Google Gemini AI, and deploys a static Next.js website to GitHub Pages.
 
