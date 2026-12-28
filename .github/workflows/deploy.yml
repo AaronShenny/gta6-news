@@ -2,8 +2,8 @@ name: Deploy to GitHub Pages
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "30 7 * * *"
+  #schedule:
+  #  - cron: "30 7 * * *"
 
 
 permissions:
