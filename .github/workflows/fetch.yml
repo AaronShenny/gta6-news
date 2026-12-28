@@ -1,8 +1,8 @@
 name: Fetch GTA 6 News
 
 on:
-  schedule:
-    - cron: '0 */6 * * *' # Every 6 hours
+  #schedule:
+    #- cron: '0 */6 * * *' # Every 6 hours
   workflow_dispatch:
 
 permissions:
